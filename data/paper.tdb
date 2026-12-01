@@ -92,7 +92,8 @@
 	Authors= {M.~A.~Bender, J.~W.~Berry, M.~Farach-Colton, R.~Johnson, T.~M.~Kroeger, P.~Pandey, C.~A.~Phillips, S.~Singh},
 	Title={Timely Reporting of Heavy Hitters using External Memory},
 	Info={\emph{TODS} 46(4):14:1--14:35, 2021.  Selected for Special Issue of ACM Transactions on Database Systems, Best of SIGMOD 2020},
-	DOI={10.1145/3472392}
+	DOI={10.1145/3472392},
+	Link={https://dl.acm.org/doi/pdf/10.1145/3472392}
 }
 
 \tuple{ Journal=1,
@@ -107,14 +108,16 @@
         Authors={M.~A.~Bender, A.~Conway, M.~Farach-Colton, W.~Jannen, Y.~Jiao, R.~Johnson, E.~Knorr, S.~McAllister, N.~Mukherjee, P.~Pandey, D.~E.~Porter, J.~Yuan, Y.~Zhan}, 
         Title={External-Memory Dictionaries in the Affine and PDAM Models},
         Info={\emph{TOPC} 8(3):15:1--15:20, 2021.  Selected for Special Issue for SPAA 2019},
-	DOI={10.1145/3470635}
+	DOI={10.1145/3470635},
+	Link={https://dl.acm.org/doi/pdf/10.1145/3470635}
 }
 
 \tuple{ Journal=1,
 	Authors= {Y.~Zhan, A.~Conway, Y.~Jiao, N.~Mukherjee, I.~Groombridge, M.~A.~Bender, M.~Farach-Colton, W.~Jannen, R.~Johnson, D.~E.~Porter, J.~Yuan},
 	Title={Copy-on-Abundant-Write for Nimble File System Clones},
   Info={\emph{TOS} 17(1):5:1--5:27, 2021.  Selected for Special Section for USENIX FAST 2020},
-	DOI={10.1145/3423495}
+	DOI={10.1145/3423495},
+	Link={https://dl.acm.org/doi/pdf/10.1145/3423495}
 }
 
 \tuple{ Journal=1,
@@ -153,7 +156,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
    Authors={A.~Apostolico, M.~Crochemore, M.~Farach-Colton, Z.~Galil, S.~Muthukrishnan},
    Title={40 Years of Suffix Trees},
    Info={\emph{CACM} 59(4):66--73, 2016},
-	DOI={10.1145/2810036}
+	DOI={10.1145/2810036},
+	Link={https://dl.acm.org/doi/pdf/10.1145/2810036}
 }
 
 \tuple{ Journal=1,
@@ -198,7 +202,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={M.~Farach-Colton, R.~J.~Fernandes, M.~A.~Mosteiro},
 	Title={Bootstrapping a Hop-optimal Network in the Weak Sensor Model},
 	Info={\emph{TALG} 5(4):37:1--37:30, 2009},
-	DOI={10.1145/1597036.1597040}
+	DOI={10.1145/1597036.1597040},
+	Link={https://dl.acm.org/doi/pdf/10.1145/1597036.1597040}
 }
 
 \tuple{Journal=1,
@@ -213,7 +218,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={N.~Alon, M.~B\u{a}doiu, E.~Demaine, M.~Farach-Colton, M.~Hajiaghayi, A.~Sidiropoulos},
 	Title={Ordinal Embeddings of Minimum Relaxation: General Properties, Trees, and Ultrametrics},
 	Info={\emph{TALG} 4(4):46:1--46:21, 2008},
-	DOI={10.1145/1383369.1383377}
+	DOI={10.1145/1383369.1383377},
+	Link={https://dl.acm.org/doi/pdf/10.1145/1383369.1383377}
 }
 
 \tuple{ Journal=1,
@@ -236,14 +242,16 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={M.~Farach-Colton and R.~Shah},
 	Title={On the Complexity of Ordinal Clustering},
 	Info={\emph{J.\ Classif.} 23(1):79--102, 2006},
-	DOI={10.1007/s00357-006-0005-3}
+	DOI={10.1007/s00357-006-0005-3},
+	Link={https://web.archive.org/web/20060913183548id_/http://www.cs.rutgers.edu/~farach/pubs/OrdinalClustering.pdf}
 }
 
 \tuple{ Journal=1,
 	Authors={M.~A.~Bender, M.~Farach-Colton, G.~Pemmasani, S.~Skiena, P.~Sumazin},
 	Title={All-Pairs Lowest Common Ancestors in Trees and Directed Acyclic Graphs},
 	Info={\emph{J.\ Algorithms} 57(2):75--94, 2005},
-	DOI={10.1016/j.jalgor.2005.08.001}
+	DOI={10.1016/j.jalgor.2005.08.001},
+	Link={https://www3.cs.stonybrook.edu/~bender/pub/JALG05-daglca.pdf}
 }
 
 \tuple{ Journal=1,
@@ -251,7 +259,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={M.~A.~Bender, E.~Demaine, M.~Farach-Colton},
 	Title={Cache-Oblivious B-Trees},
 	Info={\emph{SICOMP} 35(2):341--358, 2005},
-	DOI={10.1137/s0097539701389956}
+	DOI={10.1137/s0097539701389956},
+	Link={https://web.archive.org/web/20060913184024id_/http://www.cs.rutgers.edu/~farach/pubs/cache-oblivious-Btree-full.pdf}
 }
 
 \tuple{ Journal=1,
@@ -315,7 +324,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={K.~Chen, D.~Durand, M.~Farach-Colton},
 	Title={Notung: Dating gene duplications using gene family trees},
 	Info={\emph{JCB} 7(3--4):429--447, 2000},
-	DOI={10.1089/106652700750050871}
+	DOI={10.1089/106652700750050871},
+	Link={https://web.archive.org/web/20060913183101id_/http://www.cs.rutgers.edu/~farach/pubs/NotungJCB.pdf}
 }
 
 \tuple{ Journal=1,
@@ -341,7 +351,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={R.~Agarwala, V.~Bafna, M.~Farach, M.~Paterson, M.~Thorup},
 	Title={On the Approximability of Numerical Taxonomy (Fitting Distances by Tree Metrics)},
 	Info={\emph{SICOMP} 28(3):1073--1085, 1999},
-	DOI={10.1137/s0097539795296334}
+	DOI={10.1137/s0097539795296334},
+	Link={https://web.archive.org/web/20060913183051id_/http://www.cs.rutgers.edu/~farach/pubs/AdditiveSICOMP.pdf}
 }
 
 \tuple{ Journal=1,
@@ -358,14 +369,16 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={M.~Farach and M.~Thorup},
 	Title={String Matching in Lempel-Ziv Compressed Strings},
 	Info={\emph{Algorithmica} 20(4):388--404, 1998},
-	DOI={10.1007/pl00009202}
+	DOI={10.1007/pl00009202},
+	Link={https://web.archive.org/web/20060913182814id_/http://www.cs.rutgers.edu/~farach/pubs/LZ1-Algorithmica.pdf}
 }
 
 \tuple{ Journal=1,
 	Authors={M.~Farach and S.~Muthukrishnan},
 	Title={Optimal Parallel Randomized Renaming},
 	Info={\emph{IPL} 61(1):7--10, 1997},
-	DOI={10.1016/s0020-0190(96)00182-2}
+	DOI={10.1016/s0020-0190(96)00182-2},
+	Link={https://web.archive.org/web/20060913183143id_/http://www.cs.rutgers.edu/~farach/pubs/PSort.pdf}
 }
 
 \tuple{ Journal=1,
@@ -381,7 +394,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={A.~Amir, G.~Benson, M.~Farach},
 	Title={Optimal Two Dimensional Compressed Matching}, 
 	Info={\emph{J.\ Algorithms} 24(2):354--379, 1997},
-	DOI={10.1006/jagm.1997.0860}
+	DOI={10.1006/jagm.1997.0860},
+	Link={https://web.archive.org/web/20050424175502id_/http://www.cs.rutgers.edu:80/~farach/pubs/2DCompJALG.pdf}
 }
 
 \tuple{ Journal=1,
@@ -389,7 +403,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={M.~Farach},
 	Title={Recognizing Circular Decomposable Metrics},
 	Info={\emph{JCB} 4(2):157--162, 1997},
-	DOI={10.1089/cmb.1997.4.157}
+	DOI={10.1089/cmb.1997.4.157},
+	Link={https://web.archive.org/web/20060913182736id_/http://www.cs.rutgers.edu/~farach/pubs/CDMJCB.pdf}
 }
 
 \tuple{ Journal=1,
@@ -405,7 +420,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={J.~Cohen and M.~Farach},
 	Title={Numerical Taxonomy on Data: Experimental Results},
 	Info={\emph{JCB} 4(4):547--558, 1997},
-	DOI={10.1089/cmb.1997.4.547}
+	DOI={10.1089/cmb.1997.4.547},
+	Link={https://web.archive.org/web/20060913183026id_/http://www.cs.rutgers.edu/~farach/pubs/NumTaxDataJCB.pdf}
 }
 
 \tuple{	Journal=1,
@@ -465,7 +481,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={A.~Amir, M.~Farach, S.~Muthukrishnan},
 	Title={Alphabet Dependence in Parameterized Matching},
 	Info={\emph{IPL} 49(3):111--115, 1994},
-	DOI={10.1016/0020-0190(94)90086-8}
+	DOI={10.1016/0020-0190(94)90086-8},
+	Link={https://web.archive.org/web/20060913182831id_/http://www.cs.rutgers.edu/~farach/pubs/ParametrizedMatching.pdf}
 }
 
 \tuple{	Journal=1,
@@ -490,7 +507,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={A.~Amir and M.~Farach},
 	Title={Two Dimensional Dictionary Matching},
 	Info={\emph{IPL} 44(5):233--239, 1992},
-	DOI={10.1016/0020-0190(92)90206-b}
+	DOI={10.1016/0020-0190(92)90206-b},
+	Link={https://web.archive.org/web/20060521181331id_/http://www.cs.rutgers.edu:80/~farach/pubs/2DDict.pdf}
 }
 
 \tuple{	Journal=1,
@@ -498,7 +516,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={A.~Apostolico, M.~Farach, C.~Iliopoulos},
 	Title={Optimal Superprimitivity Testing for Strings},
 	Info={\emph{IPL} 39(1):17--20, 1991},
-	DOI={10.1016/0020-0190(91)90056-n}
+	DOI={10.1016/0020-0190(91)90056-n},
+	Link={https://web.archive.org/web/20060913182910id_/http://www.cs.rutgers.edu/~farach/pubs/SuperPrim.pdf}
 }
 
 \tuple{	Journal=1,
@@ -543,7 +562,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
         Authors={M.~A.~Bender, P.~Bille, M.~Farach-Colton, J.~Fineman, I.~G{\o}rtz, M.~T.~Goodrich, H.~Koml\'{o}s, B.~C.~Kuszmaul, W.~Kuszmaul, R.~Silver, T.~Veldhuizen, R.~Zhou},
         Title={The Local/Global Disk Problem: How to Use Shared High-Bandwidth  Storage Economically},
         Info={\emph{SPAA '26}.  \textbf{Outstanding Paper Award}},
-	DOI={10.1145/3816782.3819205}
+	DOI={10.1145/3816782.3819205},
+	Link={https://dl.acm.org/doi/pdf/10.1145/3816782.3819205}
 }
 
 \tuple{ Conference=1,
@@ -558,7 +578,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={A.~Krapivin, M.~Farach-Colton, W.~Kuszmaul},
 	Title={Greedy Open Addressing Revisited: Beyond Yao's Lower Bound},
 	Info={\emph{STOC '26}},
-	DOI={10.1145/3798129.3800823}
+	DOI={10.1145/3798129.3800823},
+	Link={https://dl.acm.org/doi/pdf/10.1145/3798129.3800823}
 }
 
 \tuple{ Conference=1,
@@ -685,7 +706,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors={P.~Pandey, M.~Farach-Colton, N.~Dayan, H.~Zhang},
 	Title={Beyond Bloom: A Tutorial on Future Feature-Rich Filters},
 	Info={\emph{SIGMOD '24} (Tutorial)},
-	DOI={10.1145/3626246.3654681}
+	DOI={10.1145/3626246.3654681},
+	Link={https://dl.acm.org/doi/pdf/10.1145/3626246.3654681}
 }
 
 \tuple{ Conference=1,
@@ -794,7 +816,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 	Authors= {Y.~Jiao, S.~Bertron, S.~Patel, L.~Zeller, R.~Bennett, N.~Mukherjee, M.~A.~Bender, M.~Condict, A.~Conway, M.~Farach-Colton, X.~Ge, W.~Jannen, R.~Johnson, D.~E.~Porter, J.~Yuan}, 
 	Title= {A Compleat File System for Commodity SSDs},
 	Info= {\emph{EuroSys '22}.  Artifacts Available, Artifacts Functional, Results Reproducible Badges},
-	DOI={10.1145/3492321.3519571}
+	DOI={10.1145/3492321.3519571},
+	Link={https://dl.acm.org/doi/pdf/10.1145/3492321.3519571}
 }
 
 \tuple{ Conference=1,
@@ -809,7 +832,8 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
         Authors={M.~A.~Bender, A.~Bhattacharjee, A.~Conway, M.~Farach-Colton, R.~Johnson, S.~Kannan, W.~Kuszmaul, N.~Mukherjee, D.~E.~Porter, G.~Tagliavini, J.~Vorobyeva, E.~T.~West}, 
         Title={ Paging and the Address Translation Problem},
         Info={\emph{SPAA '21}},
-	DOI={10.1145/3409964.3461814}
+	DOI={10.1145/3409964.3461814},
+	Link={https://dl.acm.org/doi/pdf/10.1145/3409964.3461814}
 }
 
 \tuple{ Conference=1,
@@ -1028,7 +1052,8 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={M.~A.~Bender, R.~Chowdhury, A.~Conway, M.~Farach-Colton, P.~Ganapathi, R.~Johnson, S.~McCauley, B.~Simon, S.~Singh},
 	Title={The I/O Complexity of Computing Prime Tables},
 	Info={\emph{LATIN '16}},
-	DOI={10.1007/978-3-662-49529-2_15}
+	DOI={10.1007/978-3-662-49529-2_15},
+	Link={https://inria.hal.science/hal-01326317v1/file/sieve.pdf}
 }
 
 \tuple{ Conference=1,
@@ -1057,7 +1082,8 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={M.~A.~Bender, M.~Farach-Colton, S.~Fekete, J.~Fineman, S.~Gilbert},
 	Title={Cost-Oblivious Reallocation for Scheduling and Planning},
 	Info={\emph{SPAA '15}},
-	DOI={10.1145/2755573.2755589}
+	DOI={10.1145/2755573.2755589},
+	Link={https://dl.acm.org/doi/pdf/10.1145/2755573.2755589}
 }
 
 \tuple{ Conference=1,
@@ -1071,7 +1097,8 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={M.~A.~Bender, M.~Farach-Colton, M.~Goswami, D.~Medjedovic, P.~Montes, M.-T.~Tsai},
 	Title={The Batched Predecessor Problem in External Memory},
 	Info={\emph{ESA '14}},
-	DOI={10.1007/978-3-662-44777-2_10}
+	DOI={10.1007/978-3-662-44777-2_10},
+	Link={https://www3.cs.stonybrook.edu/~bender/newpub/2014-BenderFaGo-esa-batchpred.pdf}
 }
 
 \tuple{ Conference=1,
@@ -1101,7 +1128,8 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={A.~Apostolico, M.~Crochemore, M.~Farach-Colton, Z.~Galil, S.~Muthukrishnan},
 	Title={Forty Years of Text Indexing},
 	Info={\emph{CPM '13}},
-	DOI={10.1007/978-3-642-38905-4_1}
+	DOI={10.1007/978-3-642-38905-4_1},
+	Link={https://hal.science/hal-01246128v1/file/ACFGM2013.pdf}
 }
 
 \tuple{ Conference=1,
@@ -1190,7 +1218,8 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={M.~A.~Bender, M.~Farach-Colton, J.~Fineman, Y.~Fogel, B.~C.~Kuszmaul, J.~Nelson},
 	Title={Cache-Oblivious Streaming B-Trees},
 	Info={\emph{SPAA '07}},
-	DOI={10.1145/1248377.1248393}
+	DOI={10.1145/1248377.1248393},
+	Link={https://dl.acm.org/doi/pdf/10.1145/1248377.1248393}
 }
 
 \tuple{ Conference=1,
@@ -1204,14 +1233,16 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={M.~Farach-Colton, R.~J.~Fernandes, M.~A.~Mosteiro},
 	Title={Lower Bounds for Clear Transmissions in Radio Networks},
 	Info={\emph{LATIN '06}},
-	DOI={10.1007/11682462_42}
+	DOI={10.1007/11682462_42},
+	Link={https://web.archive.org/web/20190426221708/https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.269.2573&rep=rep1&type=pdf}
 }
 
 \tuple{ Conference=1,
 	Authors={M.~A.~Bender, M.~Farach-Colton, B.~C.~Kuszmaul},
 	Title={Cache-Oblivious String B-Trees},
 	Info={\emph{PODS '06}},
-	DOI={10.1145/1142351.1142385}
+	DOI={10.1145/1142351.1142385},
+	Link={https://dl.acm.org/doi/pdf/10.1145/1142351.1142385}
 }
 
 \tuple{ Conference=1,
@@ -1225,7 +1256,8 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={M.~A.~Bender, M.~Farach-Colton, S.~He, B.~C.~Kuszmaul, C.~E.~Leiserson},
 	Title={Adversarial Contention Resolution for Simple Channels},
 	Info={\emph{SPAA '05}},
-	DOI={10.1145/1073970.1074023}
+	DOI={10.1145/1073970.1074023},
+	Link={https://dl.acm.org/doi/pdf/10.1145/1073970.1074023}
 }
 
 \tuple{ Conference=1,
@@ -1252,7 +1284,8 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={M.~Farach-Colton, Y.~Huang, J.~Woolford},
 	Title={Discovering Temporal Relations in Molecular Pathways Using Protein-Protein Interactions},
 	Info={\emph{RECOMB '04}},
-	DOI={10.1145/974614.974635}
+	DOI={10.1145/974614.974635},
+	Link={https://dl.acm.org/doi/pdf/10.1145/974614.974635}
 }
 
 \tuple{ Conference=1,
@@ -1302,32 +1335,37 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={M.~Charikar, K.~Chen, M.~Farach-Colton},
 	Title={Finding Frequent Items in Data Streams},
 	Info={\emph{ICALP '02}},
-	DOI={10.1007/3-540-45465-9_59}
+	DOI={10.1007/3-540-45465-9_59},
+	Link={https://web.archive.org/web/20050519223014id_/http://www.cs.rutgers.edu:80/~farach/pubs/FrequentStream.pdf}
 }
 
 \tuple{ Conference=1,
 	Authors={R.~Shah and M.~Farach-Colton},
 	Title={Undiscretized Dynamic Programming: Faster Algorithms for Facility Location and Related Problems on Trees},
-	Info={\emph{SODA '02}}
+	Info={\emph{SODA '02}},
+	Link={https://web.archive.org/web/20060913183253id_/http://www.cs.rutgers.edu/~farach/pubs/FacilLocSoda02.pdf}
 }
 
 \tuple{ Conference=1,
 	Authors={M.~Farach-Colton and G.~Hristescu},
 	Title={Structure-based Feature Extraction from Protein Databases},
-	Info={\emph{METMBS '01}}
+	Info={\emph{METMBS '01}},
+	Link={https://web.archive.org/web/20060208090905id_/http://www.cs.rutgers.edu:80/~farach/pubs/metmbs_paper.pdf}
 }
 
 \tuple{ Conference=1,
 	Authors={M.~Farach-Colton and R.~Shah},
 	Title={On the Midpath Tree Conjecture: A Counter-Example},
-	Info={\emph{SODA '01}}
+	Info={\emph{SODA '01}},
+	Link={https://web.archive.org/web/20060913183512id_/http://www.cs.rutgers.edu/~farach/pubs/MidpathConjecture.pdf}
 }
 
 \tuple{ Conference=1,
 	Authors={M.~Farach-Colton and G.~Hristescu},
 	Title={COFE: A Scalable Method for Feature Extraction from Complex Objects},
 	Info={\emph{DaWaK '00}},
-	DOI={10.1007/3-540-44466-1_36}
+	DOI={10.1007/3-540-44466-1_36},
+	Link={https://web.archive.org/web/20060913183228id_/http://www.cs.rutgers.edu/~farach/pubs/COFEdawak.pdf}
 }
 
 \tuple{ Conference=1,
@@ -1341,21 +1379,24 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={K.~Chen, D.~Durand, M.~Farach-Colton},
 	Title={Notung: Dating gene duplications using gene family trees},
 	Info={\emph{RECOMB '00}},
-	DOI={10.1145/332306.332351}
+	DOI={10.1145/332306.332351},
+	Link={https://dl.acm.org/doi/pdf/10.1145/332306.332351}
 }
 
 \tuple{ Conference=1,
 	Authors={M.~A.~Bender, E.~Demaine, M.~Farach-Colton},
 	Title={Cache-Oblivious B-Trees},
 	Info={\emph{FOCS '00}},
-	DOI={10.1109/sfcs.2000.892128}
+	DOI={10.1109/sfcs.2000.892128},
+	Link={https://web.archive.org/web/20060913184024id_/http://www.cs.rutgers.edu/~farach/pubs/cache-oblivious-Btree-full.pdf}
 }
 
 \tuple{ Conference=1,
 	Authors={M.~Farach-Colton and P.~Indyk},
 	Title={Approximate Nearest Neighbor Algorithms for Hausdorff Metrics via Embeddings},
 	Info={\emph{FOCS '99}},
-	DOI={10.1109/sffcs.1999.814589}
+	DOI={10.1109/sffcs.1999.814589},
+	Link={https://web.archive.org/web/20060913183500id_/http://www.cs.rutgers.edu/~farach/pubs/Hausdorff.pdf}
 }
 
 \tuple{ Conference=1,
@@ -1369,7 +1410,8 @@ Title={The Full Path to Full-Path Indexing},
 \tuple{ Conference=1,
 	Authors={Y.~Bartal, M.~Farach-Colton, S.~Yooseph, L.~Zhang},
 	Title={Fast, Fair and Frugal Bandwidth Allocation in ATM Networks},
-	Info={\emph{SODA '99}}
+	Info={\emph{SODA '99}},
+	Link={https://web.archive.org/web/20060425113822id_/http://www.cs.rutgers.edu:80/~farach/pubs/FastFairFrugal.pdf}
 }
 
 \tuple{ Conference=1,
@@ -1419,7 +1461,8 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={M.~Farach},
 	Title={Optimal Suffix Tree Construction with Large Alphabets},
 	Info={\emph{FOCS '97}},
-	DOI={10.1109/sfcs.1997.646102}
+	DOI={10.1109/sfcs.1997.646102},
+	Link={https://web.archive.org/web/20060913184019id_/http://www.cs.rutgers.edu/~farach/pubs/Suffix.pdf}
 }
 
 \tuple{ Conference=1,
@@ -1452,7 +1495,8 @@ Title={The Full Path to Full-Path Indexing},
 \tuple{ Conference=1,
 	Authors={R.~Agarwala, V.~Bafna, M.~Farach, M.~Paterson, M.~Thorup},
 	Title={On the Approximability of Numerical Taxonomy (Fitting Distances by Tree Metrics)},
-	Info={\emph{SODA '96}}
+	Info={\emph{SODA '96}},
+	Link={https://web.archive.org/web/20060913183235id_/http://www.cs.rutgers.edu/~farach/pubs/Additive.pdf}
 }
 
 \tuple{ Conference=1,
@@ -1467,7 +1511,8 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={M.~Farach and S.~Muthukrishnan},
 	Title={Optimal Logarithmic Time Randomized Suffix Tree Construction},
 	Info={\emph{ICALP '96}},
-	DOI={10.1007/3-540-61440-0_158}
+	DOI={10.1007/3-540-61440-0_158},
+	Link={https://web.archive.org/web/20060913183647id_/http://www.cs.rutgers.edu/~farach/pubs/PRAMSuffixICALP.pdf}
 }
 
 \tuple{	Conference=1,
@@ -1540,14 +1585,16 @@ Title={The Full Path to Full-Path Indexing},
 	Authors={M.~Farach, S.~Kannan, T.~Warnow},
 	Title={A Robust Model for Finding Optimal Evolutionary Trees},
 	Info={\emph{STOC '93}},
-	DOI={10.1145/167088.167132}
+	DOI={10.1145/167088.167132},
+	Link={https://dl.acm.org/doi/pdf/10.1145/167088.167132}
 }
 
 \tuple{ Conference=1,
 	Authors={A.~Amir, G.~Benson, M.~Farach},
 	Title={Parallel Two Dimensional Pattern Matching},
 	Info={\emph{SPAA '93}},
-	DOI={10.1145/165231.165242}
+	DOI={10.1145/165231.165242},
+	Link={https://dl.acm.org/doi/pdf/10.1145/165231.165242}
 }
 
 \tuple{	Conference=1,
@@ -1583,7 +1630,8 @@ Title={The Full Path to Full-Path Indexing},
 \tuple{	Conference=1,
 	Authors={A.~Amir and M.~Farach},
 	Title={Efficient 2-dimensional Approximate Matching of Non-rectangular Figures},
-	Info={\emph{SODA '91}}
+	Info={\emph{SODA '91}},
+	Link={https://web.archive.org/web/20060517070202id_/http://www.cs.rutgers.edu:80/~farach/pubs/HalfRec.pdf}
 }
 
 \tuple{	Conference=1,
