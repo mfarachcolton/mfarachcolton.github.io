@@ -545,6 +545,13 @@ Info={\emph{TOS} 13(1):3:1--3:26, 2017.  Selected for Special Issue for USENIX F
 }
 
 \tuple{ Conference=1,
+	Authors={M.~A.~Bender, M.~Farach-Colton, A.~Krapivin, P.~Kundu, J.~Kuszmaul, M.~Kuszmaul, W.~Kuszmaul, J.~Liang},
+	Title={Contention Resolution Against an Adversarial Scheduler},
+	Info={\emph{SPAA '27}},
+	Link={https://arxiv.org/pdf/2611.09747}
+}
+
+\tuple{ Conference=1,
 	Authors={M.~A.~Bender, A.~Conway, M.~Farach-Colton, H.~Koml\'os, W.~Kuszmaul, N.~Wein},
 	Title={Tight Bounds for Memory Allocation With and Without Request Fragmentation},
 	Info={\emph{SODA '27}},
